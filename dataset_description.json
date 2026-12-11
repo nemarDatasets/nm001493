@@ -1,0 +1,45 @@
+{
+  "Name": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Hirsch, Joy",
+    "Zhang, Xian",
+    "Noah, Adam",
+    "Singh, Rahul",
+    "McPartland, James"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5061/dryad.w6m905qvp",
+    "https://datadryad.org/dataset/doi:10.5061/dryad.w6m905qvp",
+    "https://doi.org/10.1038/s41598-024-53942-z"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The repository record does not describe how these values were produced from the measured intensities. This copy's README records, from the release's own files or the associated paper: \"the release does not say whether the values were preprocessed; the first sample is not zero in most channels.\" Source format as read by the converter: signal tables."
+    },
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "271e40d5ee",
+      "CodeURL": "https://github.com/nemarDatasets/nm000910/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.w6m905qvp",
+      "DOI": "10.5061/dryad.w6m905qvp",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-024-53942-z).",
+  "EthicsApprovals": [
+    "in accordance with guidelines and regulations approved by the Yale University Human Investigation Committee (HIC #1512016895) approved by the Yale University Human Investigation Committee (HIC #1512016895)"
+  ],
+  "Funding": [
+    "National Institute of Mental Health, R01MH111629"
+  ],
+  "Version": "1.0.0"
+}
