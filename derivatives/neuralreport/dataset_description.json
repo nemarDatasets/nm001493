@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative"
+}

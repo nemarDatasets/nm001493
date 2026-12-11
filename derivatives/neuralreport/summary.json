@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
+  "modality": "nirs",
+  "n_subjects": 36,
+  "n_recordings": 144,
+  "recording_hours": 7.938188
+}
