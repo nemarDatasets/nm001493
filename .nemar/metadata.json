@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
+  "description": "A fNIRS dataset of hemodynamic responses (oxygenated and deoxygenated hemoglobin concentration changes) recorded during live eye-to-eye contact and eye-to-video tasks in 17 adults with autism spectrum disorder and 19 typically developed adults. The data were used to predict individual Autism Diagnostic Observation Schedule (ADOS) scores with support vector machine models. This BIDS-NIRS derivative copy converts the released signal tables to SNIRF without altering values.",
+  "methods_description": "Hemodynamic signals were acquired with a continuous-wave fNIRS system (Shimadzu LABNIRS) at about 27.8 Hz, using wavelengths of 780, 805 and 830 nm, during EyeEye and EyeVideo tasks. Hemoglobin values are released in mM*cm, with 60, 61 or 63 channels depending on the subject.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Hirsch, Joy": {
       "orcid": "0000-0002-1418-6489",
@@ -17,6 +22,26 @@
     "Singh, Rahul": {},
     "McPartland, James": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "autism spectrum disorder"
+    },
+    {
+      "term": "ADOS"
+    },
+    {
+      "term": "eye contact"
+    },
+    {
+      "term": "support vector machine"
+    },
+    {
+      "term": "social neuroscience"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.w6m905qvp",
@@ -50,14 +75,11 @@
       "award_number": "R01MH111629"
     }
   ],
-  "title": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "832 MB (145 files)"
   ],
@@ -67,28 +89,6 @@
     ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 17 adults with autism spectrum disorder and 19 typically developed adults. Participants took part in live eye-to-eye contact and eye-to-video tasks. The release provides oxygenated and deoxygenated hemoglobin concentration changes, converted to BIDS-NIRS (SNIRF). It supports prediction of individual ADOS scores from neural responses during live eye contact.",
-  "methods_description": "Hemodynamic signals were acquired with a continuous-wave fNIRS system (Shimadzu LABNIRS) at about 27.8 Hz, using wavelengths of 780, 805 and 830 nm. Participants completed EyeEye and EyeVideo tasks. Hemoglobin values are released in mM·cm. The values were converted to SNIRF without filtering, resampling or rescaling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "autism spectrum disorder"
-    },
-    {
-      "term": "ADOS"
-    },
-    {
-      "term": "eye contact"
-    },
-    {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "social neuroscience"
-    }
   ],
   "source_hash": "fd98c7526dc2bdfffa45eddb82f7cebae7783fb1c6c749722d2b8227f781d98c"
 }
