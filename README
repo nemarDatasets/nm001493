@@ -101,13 +101,10 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check FLAG (hbo: declared unit implies median SD 216 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 199 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 189 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout VARIES, 2 outlier recordings.
 
 ## Paper and verification
 
 - Paper: Xian Zhang (first author) (2024). Support vector machine prediction of individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact. Scientific Reports. https://doi.org/10.1038/s41598-024-53942-z
-- Checked against this deposit at commit 45aba88d15fd (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Agrees (2): device.sampling_rate_hz (30); participants.n (36).
 - Filled in from the paper (3): Manufacturer = Shimadzu in *_nirs.json (144 files) (doi:10.1038/s41598-024-53942-z, Methods > Part 1: Participants, tasks, data acquisition and processing > Functional NIRS signal acquisition and channel , paragraph 24); ManufacturersModelName = LABNIRS in *_nirs.json (144 files) (doi:10.1038/s41598-024-53942-z, Methods > Part 1: Participants, tasks, data acquisition and processing > Functional NIRS signal acquisition and channel , paragraph 24); EthicsApprovals = in accordance with guidelines and regulations approved by the Yale University Human Investigation Committee (HIC #151201 [...] in dataset_description.json (doi:10.1038/s41598-024-53942-z, Methods > Part 1: Participants, tasks, data acquisition and processing > Participants, paragraph 22).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.holder (extended head-coverage fNIRS cap); placement.digitized (yes); placement.digitizer (Polhemus 3-D digitizer); participants.age_mean (ASD: 25; TD: 26); participants.age_sd (ASD: 4.9; TD: 5.8); participants.age_unit (years); participants.population (adults, patients: autism spectrum disorder).
