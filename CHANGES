@@ -1,3 +1,6 @@
+1.0.2 2026-12-18
+  - Pinned Dryad snapshot to version 4 in SourceDatasets and README.
+
 1.0.1 2026-12-16
   - Proactive QC metadata & LICENSE/README hygiene.
 
