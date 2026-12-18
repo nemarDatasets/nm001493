@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
-  "description": "A derivative fNIRS dataset of oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system from 36 adults (17 with autism spectrum disorder and 19 typically developed) during live eye-to-eye contact and eye-to-video tasks. The data were used to predict individual Autism Diagnostic Observation Schedule (ADOS) scores with support vector machine models. This copy converts the released signal tables to BIDS-NIRS (SNIRF) without altering the values.",
-  "methods_description": "Hemodynamic signals were acquired with a continuous-wave fNIRS system (Shimadzu LABNIRS) at a sampling rate of about 27.8 Hz, using wavelengths of 780, 805 and 830 nm. Participants performed EyeEye (live eye contact) and EyeVideo tasks. Haemoglobin values are released in mM·cm and were converted unchanged to SNIRF.",
+  "description": "This dataset contains fNIRS recordings (oxygenated and deoxygenated haemoglobin concentration changes) from 36 adults, 17 with autism spectrum disorder and 19 typically developed, during live eye-to-eye contact and eye-to-video tasks. It was used to predict individual ADOS scores with support vector machine models. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release, with 144 recordings acquired on a Shimadzu LABNIRS system.",
+  "methods_description": "Hemodynamic signals were acquired with a continuous-wave Shimadzu LABNIRS fNIRS system (wavelengths 780, 805, 830 nm; 27.78 Hz sampling) while participants performed live eye-to-eye contact (EyeEye) and eye-to-video (EyeVideo) tasks. Released HbO and HbR values (mM·cm) were converted unchanged to SNIRF.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,7 +38,7 @@
       "term": "eye contact"
     },
     {
-      "term": "social neuroscience"
+      "term": "social interaction"
     },
     {
       "term": "support vector machine"
@@ -93,5 +93,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b5f0193075db8cce473eed421bbf9268008e48d028498f7a95ed1607bc0b96df"
+  "source_hash": "634b18dc679ca0e7b18498410bb32b2a13b0174ff5713ec6f773b2372c30a7d6"
 }
