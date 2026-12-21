@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
-  "description": "This dataset contains fNIRS hemoglobin concentration changes (HbO and HbR) recorded with a Shimadzu LABNIRS system from 17 adults with autism spectrum disorder and 19 typically developed adults during live eye-to-eye contact and eye-to-video tasks. It was released to support prediction of individual ADOS scores from neural responses using support vector machines. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release, with signal values left unchanged.",
-  "methods_description": "Hemodynamic signals were acquired with a continuous-wave fNIRS system (Shimadzu LABNIRS) at about 27.8 Hz, using wavelengths of 780, 805 and 830 nm. Participants completed EyeEye (live eye contact) and EyeVideo tasks. Values are hemoglobin concentration changes in mM·cm, converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of oxygenated and deoxygenated haemoglobin concentration changes from 36 adults, 17 with autism spectrum disorder and 19 typically developed. Participants performed live eye-to-eye contact and eye-to-video tasks. The data were used to predict individual Autism Diagnostic Observation Schedule (ADOS) scores with support vector machine models. They are converted to BIDS-NIRS (SNIRF) from the Dryad release.",
+  "methods_description": "Hemodynamic signals were acquired with a continuous-wave fNIRS system (Shimadzu LABNIRS) at about 27.8 Hz, using wavelengths of 780, 805 and 830 nm. Participants performed eye-to-eye and eye-to-video tasks. Haemoglobin values are released as mM*cm, and the conversion left them unchanged.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,16 +32,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
-      "term": "eye contact"
-    },
-    {
       "term": "ADOS"
     },
     {
-      "term": "support vector machine"
+      "term": "eye contact"
     },
     {
-      "term": "social neuroscience"
+      "term": "social interaction"
+    },
+    {
+      "term": "support vector machine"
     }
   ],
   "related_identifiers": [
@@ -93,5 +93,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0c3f0d7568b10e9ad581d6fe6989a5e5e323adb2d34b24fa617855eaed650685"
+  "source_hash": "c436451160b7f30a7c2de46f4e7627635d2d895f7fedc81122ea8edfd5d6f0c7"
 }
