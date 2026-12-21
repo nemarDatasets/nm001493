@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of oxygenated and deoxygenated haemoglobin concentration changes from 36 adults, 17 with autism spectrum disorder and 19 typically developed. Participants performed live eye-to-eye contact and eye-to-video tasks. The data were used to predict individual Autism Diagnostic Observation Schedule (ADOS) scores with support vector machine models. They are converted to BIDS-NIRS (SNIRF) from the Dryad release.",
-  "methods_description": "Hemodynamic signals were acquired with a continuous-wave fNIRS system (Shimadzu LABNIRS) at about 27.8 Hz, using wavelengths of 780, 805 and 830 nm. Participants performed eye-to-eye and eye-to-video tasks. Haemoglobin values are released as mM*cm, and the conversion left them unchanged.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 36 adults, 17 with autism spectrum disorder (ASD) and 19 typically developed, collected during live eye-to-eye contact and eye-to-video tasks. The released oxygenated and deoxygenated hemoglobin concentration signals were used to predict individual ADOS scores with support vector machine models. This copy is a BIDS-NIRS conversion of the Dryad release, containing 144 SNIRF recordings acquired with a Shimadzu LABNIRS system.",
+  "methods_description": "Hemodynamic signals were acquired with a continuous-wave Shimadzu LABNIRS fNIRS system (wavelengths 780, 805 and 830 nm, sampling at about 27.8 Hz) while participants performed eye-to-eye and eye-to-video tasks. Hemoglobin values are as released, in mM*cm, and were converted unchanged to SNIRF.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,9 +27,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Autism Spectrum Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+      "term": "autism spectrum disorder"
     },
     {
       "term": "ADOS"
@@ -38,10 +36,10 @@
       "term": "eye contact"
     },
     {
-      "term": "social interaction"
+      "term": "support vector machine"
     },
     {
-      "term": "support vector machine"
+      "term": "social neuroscience"
     }
   ],
   "related_identifiers": [
@@ -68,7 +66,7 @@
     {
       "identifier": "10.1371/journal.pone.0265798",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -93,5 +91,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c436451160b7f30a7c2de46f4e7627635d2d895f7fedc81122ea8edfd5d6f0c7"
+  "source_hash": "f25d89dc5db692a43e69b09dcfa5a85aaa9c9b98b60911fb3bf95d3d5897cc0f"
 }
