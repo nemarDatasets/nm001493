@@ -23,7 +23,6 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "271e40d5ee",
-      "CodeURL": "https://github.com/nemarDatasets/nm000910/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -41,5 +40,5 @@
   "Funding": [
     "National Institute of Mental Health, R01MH111629"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
