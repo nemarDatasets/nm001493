@@ -1,8 +1,12 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS participant label: group (ASD or TD) and participant number as used in the release."
   },
   "group": {
-    "Description": "Group as given in the source"
+    "Description": "Participant group, from the file names of the release.",
+    "Levels": {
+      "ASD": "Autism spectrum disorder",
+      "TD": "Typically developed"
+    }
   }
 }

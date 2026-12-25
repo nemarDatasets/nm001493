@@ -18,12 +18,11 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The repository record does not describe how these values were produced from the measured intensities. This copy's README records, from the release's own files or the associated paper: \"the release does not say whether the values were preprocessed; the first sample is not zero in most channels.\" Source format as read by the converter: signal tables."
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes as text tables and no measured light intensities; this copy converts the released values unchanged. The release does not say how the values were computed from the measured intensities or whether they were preprocessed further."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "271e40d5ee",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Name": "fNIRS table-to-BIDS converter",
+      "Description": "Conversion of the released text tables to SNIRF 1.1 and BIDS-NIRS. The conversion code is not included in this repository."
     }
   ],
   "SourceDatasets": [
@@ -35,10 +34,10 @@
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-024-53942-z).",
   "EthicsApprovals": [
-    "in accordance with guidelines and regulations approved by the Yale University Human Investigation Committee (HIC #1512016895) approved by the Yale University Human Investigation Committee (HIC #1512016895)"
+    "All participants provided written and verbal informed consent in accordance with guidelines and regulations approved by the Yale University Human Investigation Committee (HIC #1512016895) and were paid for their participation."
   ],
   "Funding": [
     "National Institute of Mental Health, R01MH111629"
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

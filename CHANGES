@@ -1,5 +1,11 @@
+1.0.4	2026-12-25
+  - Removed the remaining internal log and script references from the 144 *_nirs.json sidecars.
+  - Replaced EthicsApprovals with the complete sentence from the associated paper.
+  - Rewrote the README around the released files; removed internal processing notes and an empty section.
+  - No recording changed.
+
 1.0.3	2026-12-21
-  - Removed non-matching GeneratedBy CodeURL pointing to nm000910/code, removed internal R6/ log and script references from README, aligned README Dryad version reference to version 4, and added official CC0-1.0 LICENSE.
+  - Removed non-matching GeneratedBy CodeURL that named another repository, removed internal log and script references from README, aligned README Dryad version reference to version 4, and added official CC0-1.0 LICENSE.
 
 1.0.2	2026-12-18
   - Pinned Dryad snapshot to version 4 in SourceDatasets and README.
