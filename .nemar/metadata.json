@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 36 adults, 17 with autism spectrum disorder (ASD) and 19 typically developed, collected during live eye-to-eye contact and eye-to-video tasks. The released oxygenated and deoxygenated hemoglobin concentration signals were used to predict individual ADOS scores with support vector machine models. This copy is a BIDS-NIRS conversion of the Dryad release, containing 144 SNIRF recordings acquired with a Shimadzu LABNIRS system.",
-  "methods_description": "Hemodynamic signals were acquired with a continuous-wave Shimadzu LABNIRS fNIRS system (wavelengths 780, 805 and 830 nm, sampling at about 27.8 Hz) while participants performed eye-to-eye and eye-to-video tasks. Hemoglobin values are as released, in mM*cm, and were converted unchanged to SNIRF.",
+  "description": "This derivative BIDS-NIRS dataset contains functional near-infrared spectroscopy recordings from 36 adults, 17 with autism spectrum disorder and 19 typically developed controls, during live eye-to-eye contact and eye-to-video viewing tasks. It holds oxygenated and deoxygenated haemoglobin concentration changes as released by the depositor, converted to SNIRF. The data support prediction of individual ADOS scores from neural responses to live eye contact.",
+  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system at 780, 805 and 830 nm with a nominal 3 cm source-detector distance. Each participant completed two runs of each of two tasks, EyeEye and EyeVideo, with six face-gaze blocks per run. Released HbO/HbR text tables were converted unchanged to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,13 +30,13 @@
       "term": "autism spectrum disorder"
     },
     {
-      "term": "ADOS"
-    },
-    {
       "term": "eye contact"
     },
     {
-      "term": "support vector machine"
+      "term": "ADOS"
+    },
+    {
+      "term": "hemoglobin"
     },
     {
       "term": "social neuroscience"
@@ -66,7 +66,7 @@
     {
       "identifier": "10.1371/journal.pone.0265798",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -91,5 +91,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f25d89dc5db692a43e69b09dcfa5a85aaa9c9b98b60911fb3bf95d3d5897cc0f"
+  "source_hash": "9086eb539bf0d29a0dd988585bca0fbf9a4d0af8a72a206ce9984cd256bb1676"
 }
