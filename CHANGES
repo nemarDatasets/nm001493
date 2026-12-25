@@ -1,5 +1,5 @@
 1.0.4	2026-12-25
-  - Removed the remaining internal log and script references from the 144 *_nirs.json sidecars.
+  - Removed the internal provenance block from the 144 *_nirs.json sidecars; the README describes the acquisition facts and their sources.
   - Replaced EthicsApprovals with the complete sentence from the associated paper.
   - Rewrote the README around the released files; removed internal processing notes and an empty section.
   - No recording changed.
