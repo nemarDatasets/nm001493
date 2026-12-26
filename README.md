@@ -55,6 +55,14 @@ The associated paper states, under "Ethical approval and guidelines":
 - The 2024 paper gives a sampling rate of 30 samples per second. The rates above come from the time column of each recording.
 - The papers describe 54 (2024) and 58 (2022) channels per participant. The released files hold 60, 61 or 63, and all are kept.
 
+The recording lengths range from 195.624 to 244.296 seconds. The total duration counts every sample, including time outside the scheduled blocks. The SNIRF fields `MeasurementDate` and `MeasurementTime` use the same placeholders (`1985-01-01` and `00:00:00Z`) throughout. Use the time vector within each run for event alignment.
+
+| Sampling rate (Hz) | Measurement channels | HbO and HbR columns combined | Runs |
+|---|---:|---:|---:|
+| 27.7778 | 61 | 122 | 64 |
+| 27.7778 | 63 | 126 | 40 |
+| 30.303 | 60 | 120 | 40 |
+
 ## Events
 
 - `events.tsv` holds six events per run, 864 in total, at 10, 40, 70, 100, 130 and 160 s, all labelled `face_gaze_block`.
@@ -62,6 +70,8 @@ The associated paper states, under "Ethical approval and guidelines":
 - Durations are `n/a` because the sources disagree. The paper and the Dryad README describe 18 s of alternating 3 s periods followed by 12 s of rest; the text file inside the release says 15 s.
 
 ## Conversion
+
+The steps below describe the conversion of the Dryad tables. This repository contains the converted files and their metadata. The conversion scripts are unavailable here.
 
 - Each headerless text table (time, then HbO and HbR for each channel) became one SNIRF 1.1 file. No signal was filtered, resampled, cropped or rescaled.
 - After conversion, every SNIRF file was read back and its samples, time vector and channel list matched the source table.

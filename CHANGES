@@ -1,3 +1,7 @@
+1.0.8	2026-12-26
+  - Documented the fixed SNIRF date and time, run lengths and channel counts by sampling rate in README.md.
+  - Clarified which conversion materials are available.
+
 1.0.7	2026-12-26
   - Regenerated the NeuralReport summary and HTML report from all 144 recordings.
 
