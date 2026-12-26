@@ -43,7 +43,7 @@ The associated paper states, under "Ethical approval and guidelines":
 
 | Property | Value |
 |---|---|
-| Sampling rate | 27.7778 Hz in 104 recordings and 30.303 Hz in 40 recordings |
+| Sampling rate | 27.7778 Hz (27.78 Hz rounded) in 104 recordings and 30.303 Hz (30.3 Hz rounded) in 40 recordings |
 | Data channels per recording | 120, 122 or 126 (HbO and HbR for 60, 61 or 63 measurement channels) |
 | Channel types | 8824 `NIRSCWHBO` and 8824 `NIRSCWHBR` over all recordings |
 | Units | mM.cm (concentration change multiplied by path length) |
