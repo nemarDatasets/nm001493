@@ -1,3 +1,7 @@
+1.0.6	2026-12-26
+  - Linked the Dryad version 4 file manifest and documented the recording tables, schedule, omitted files and gaps in participant numbering.
+  - Cited the instrument documentation for the inferred haemoglobin unit.
+
 1.0.5	2026-12-26
   - Defined the live and video gaze tasks in README.md and summarized recording counts by sampling rate.
   - Documented scheduled block onsets and missing durations and trigger values in both event dictionaries.

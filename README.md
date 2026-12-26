@@ -13,6 +13,7 @@ This is a derivative BIDS-NIRS dataset (BIDS 1.10.0) with 36 participants and 14
 - Repository: Dryad, version 4
 - URL: https://datadryad.org/dataset/doi:10.5061/dryad.w6m905qvp
 - DOI: https://doi.org/10.5061/dryad.w6m905qvp
+- [Dryad version 4 file manifest](https://datadryad.org/api/v2/versions/255335/files) for `ASDSVM.zip` and `README.md`
 - Creators: Joy Hirsch, Xian Zhang, Adam Noah, Rahul Singh, James McPartland
 - Publication year: 2023
 - Associated paper: Support vector machine prediction of individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact. Scientific Reports, 2024. https://doi.org/10.1038/s41598-024-53942-z
@@ -35,7 +36,7 @@ The associated paper states, under "Ethical approval and guidelines":
 ## Participants
 
 - The 36 participants are 17 adults with autism spectrum disorder (`sub-ASD##`) and 19 typically developed adults (`sub-TD##`). The `group` column of `participants.tsv` gives the group.
-- Labels keep the group and number used in the release, so the numbering has gaps.
+- Labels retain the group and number from Dryad. The archive’s `readme.txt` attributes gaps in the numbering to recording errors or difficulty following the protocol.
 - The release holds no age or sex for individual participants. The paper reports a mean age of 25 (SD 4.9) years for the ASD group and 26 (SD 5.8) years for the TD group.
 - Individual ADOS scores are not included in this copy.
 
@@ -50,7 +51,7 @@ The associated paper states, under "Ethical approval and guidelines":
 | Wavelengths | 780, 805 and 830 nm, from the 2022 paper |
 | Source-detector distance | 3 cm nominal, from the 2022 paper |
 
-- The release gives no unit. mM.cm is the documented Shimadzu export convention, and the size of the values agrees with it.
+- Dryad gives no unit. The `mM.cm` label in the channel tables is inferred from the [Shimadzu LABNIRS brochure](https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf), pages 4 and 13. The conversion did not change the scale of the values.
 - The 2024 paper gives a sampling rate of 30 samples per second. The rates above come from the time column of each recording.
 - The papers describe 54 (2024) and 58 (2022) channels per participant. The released files hold 60, 61 or 63, and all are kept.
 
@@ -67,10 +68,13 @@ The associated paper states, under "Ethical approval and guidelines":
 - The source time column has 5 significant digits, so the time vector was rebuilt from its first value and first step. The original column is kept in the SNIRF auxiliary channel `source_time_col_s`.
 - The tables name no source-detector pairs. Source and detector numbers therefore repeat the channel number (`S1_D1`, `S2_D2`, ...) and do not identify physical optodes.
 
-## Not included
+## Source files and omissions
 
-- Optode positions: `optodes.tsv` coordinates are `n/a` and the SNIRF probe positions are NaN. The release has per-participant channel MNI coordinates, which were not converted.
-- The original text tables and the other files of the release, which remain available from Dryad.
+The Dryad archive contains 183 files. The conversion used all 144 recording tables (72 live and 72 video) and the block schedule in `onset.txt`. The original files remain on Dryad.
+
+- The 36 `*_xyz.txt` tables give channel coordinates in MNI space. They do not resolve the individual source and detector positions needed for the probe. Coordinates in `*_optodes.tsv` are `n/a` and SNIRF probe positions are NaN.
+- `ADOS4ASD.txt` contains individual clinical scores and is outside the scope of this recording conversion.
+- The archive’s `readme.txt` and the separate Dryad `README.md` document the file layout and protocol.
 
 ## File organization
 
