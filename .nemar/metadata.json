@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
-  "description": "A derivative BIDS-NIRS conversion of a Dryad release of functional near-infrared spectroscopy recordings from 36 adults, 17 with autism spectrum disorder and 19 typically developed. Participants completed two runs each of live eye-to-eye contact and prerecorded video eye-contact tasks, alternating gaze between a partner's eyes and an LED. The data were used to predict individual ADOS scores from neural responses. The files contain oxygenated and deoxygenated haemoglobin concentration changes in SNIRF format.",
-  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system at 780, 805 and 830 nm with a nominal 3 cm source-detector distance. Each participant completed two runs of the EyeEye and EyeVideo tasks, with six gaze blocks per run. Released HbO/HbR text tables were converted unchanged to SNIRF 1.1 and BIDS-NIRS.",
+  "description": "A derivative BIDS-NIRS dataset of functional near-infrared spectroscopy recordings from 36 adults (17 with autism spectrum disorder, 19 typically developed) during live eye-to-eye contact and prerecorded video gaze tasks. It provides 144 SNIRF recordings of oxygenated and deoxygenated haemoglobin concentration changes acquired with a Shimadzu LABNIRS system. The data were originally used to predict individual ADOS scores with support vector machines.",
+  "methods_description": "Participants completed two runs of two tasks, EyeEye (live partner's eyes) and EyeVideo (prerecorded video of the partner's eyes), alternating gaze between the eyes and an LED in blocks. Recordings were made with a Shimadzu LABNIRS system at 780, 805 and 830 nm, with a nominal 3 cm source-detector distance. Released HbO/HbR tables were converted unchanged to SNIRF 1.1 and BIDS-NIRS.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,10 +36,13 @@
       "term": "ADOS"
     },
     {
-      "term": "hyperscanning"
+      "term": "social interaction"
     },
     {
-      "term": "social neuroscience"
+      "term": "support vector machine"
+    },
+    {
+      "term": "hyperscanning"
     }
   ],
   "related_identifiers": [
@@ -91,5 +94,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "70a4b967ad8f243c515c04738603e3270d532ce33727334849556b0859592da8"
+  "source_hash": "5e4b873f3afd765cdd7c8213016244286a02d7e3ede9f0887623a873644aee10"
 }
