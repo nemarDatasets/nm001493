@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
-  "description": "A derivative BIDS-NIRS conversion of a Dryad release containing functional near-infrared spectroscopy recordings from 36 adults (17 with autism spectrum disorder and 19 typically developed) during live eye-to-eye contact and prerecorded-video eye gaze tasks. Each participant has two runs of each task, giving 144 SNIRF recordings. The recordings are derivative oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration change tables, not measured light intensities, and are kept unchanged from the release. The data were used to predict individual ADOS scores from neural responses.",
-  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system at 27.78 or 30.30 Hz while participants alternated gaze between a partner's eyes (live or prerecorded video) and an LED in block designs. The released HbO/HbR tables were converted unchanged to SNIRF 1.1 and BIDS-NIRS, with block-schedule events added.",
+  "description": "A derivative BIDS-NIRS conversion of a Dryad release of functional near-infrared spectroscopy recordings from 36 adults, 17 with autism spectrum disorder and 19 typically developed. Participants completed two runs each of live eye-to-eye contact and prerecorded video eye-contact tasks, alternating gaze between a partner's eyes and an LED. The data were used to predict individual ADOS scores from neural responses. The files contain oxygenated and deoxygenated haemoglobin concentration changes in SNIRF format.",
+  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system at 780, 805 and 830 nm with a nominal 3 cm source-detector distance. Each participant completed two runs of the EyeEye and EyeVideo tasks, with six gaze blocks per run. Released HbO/HbR text tables were converted unchanged to SNIRF 1.1 and BIDS-NIRS.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,9 +27,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Autism Spectrum Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+      "term": "autism spectrum disorder"
     },
     {
       "term": "eye contact"
@@ -38,12 +36,10 @@
       "term": "ADOS"
     },
     {
-      "term": "social neuroscience"
+      "term": "hyperscanning"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "social neuroscience"
     }
   ],
   "related_identifiers": [
@@ -95,5 +91,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "03ac740cd2d84a24301429c00cedcaa639a3c128e84b91b31b1f1a728c518bac"
+  "source_hash": "70a4b967ad8f243c515c04738603e3270d532ce33727334849556b0859592da8"
 }
