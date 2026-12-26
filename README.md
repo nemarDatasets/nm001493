@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001493-blue)](https://doi.org/10.82901/nemar.nm001493)
+
 # Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41598--024--53942--z-blue)](https://doi.org/10.1038/s41598-024-53942-z)
