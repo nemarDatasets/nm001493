@@ -1,3 +1,8 @@
+1.0.5	2026-12-26
+  - Defined the live and video gaze tasks in README.md and summarized recording counts by sampling rate.
+  - Documented scheduled block onsets and missing durations and trigger values in both event dictionaries.
+  - Removed scheduler references from the NeuralReport examples.
+
 1.0.4	2026-12-25
   - Removed the internal provenance block from the 144 *_nirs.json sidecars; the README describes the acquisition facts and their sources.
   - Replaced EthicsApprovals with the complete sentence from the associated paper.

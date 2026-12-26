@@ -4,7 +4,7 @@
 
 ## Overview
 
-This is a derivative BIDS-NIRS dataset (BIDS 1.10.0) with 36 participants and 144 SNIRF recordings, 7.938 hours in total. Each participant has two runs of each of two tasks, `EyeEye` and `EyeVideo`. The recordings come from a Shimadzu LABNIRS system.
+This is a derivative BIDS-NIRS dataset (BIDS 1.10.0) with 36 participants and 144 SNIRF recordings, 7.938 hours in total. Each participant has two runs of each of two tasks, `EyeEye` and `EyeVideo`. In `EyeEye`, participants looked at a live partner’s eyes. In `EyeVideo`, they looked at the partner’s eyes in a prerecorded video. Both tasks alternated gaze between the eyes and an LED. All 144 runs from the two groups are included. The recordings come from a Shimadzu LABNIRS system.
 
 `DatasetType` is `derivative` because the source release holds oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes, not measured light intensities. This copy keeps the released values unchanged. The release does not say how they were computed from the measured intensities or whether they were preprocessed further.
 
@@ -43,7 +43,7 @@ The associated paper states, under "Ethical approval and guidelines":
 
 | Property | Value |
 |---|---|
-| Sampling rate | 27.7778 Hz (27.78 Hz) for all ASD participants and for TD01-TD08 and TD15; 30.303 Hz (30.30 Hz) for TD13, TD14, TD16-TD20 and TD22-TD24 |
+| Sampling rate | 27.7778 Hz in 104 recordings and 30.303 Hz in 40 recordings |
 | Data channels per recording | 120, 122 or 126 (HbO and HbR for 60, 61 or 63 measurement channels) |
 | Channel types | 8824 `NIRSCWHBO` and 8824 `NIRSCWHBR` over all recordings |
 | Units | mM.cm (concentration change multiplied by path length) |
@@ -74,6 +74,6 @@ The associated paper states, under "Ethical approval and guidelines":
 
 ## File organization
 
-- Root files: `dataset_description.json`, `participants.tsv`, `participants.json`, `task-EyeEye_events.json`, `task-EyeVideo_events.json`, `README`, `CHANGES` and `LICENSE`.
+- Root files: `dataset_description.json`, `participants.tsv`, `participants.json`, `task-EyeEye_events.json`, `task-EyeVideo_events.json`, `README.md`, `CHANGES` and `LICENSE`.
 - `sub-*/nirs/`: SNIRF recordings with their `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv` and `*_coordsystem.json` files.
 - `derivatives/neuralreport/`: an automated signal-quality report generated during curation. It is not part of the Dryad release.
