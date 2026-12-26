@@ -74,15 +74,15 @@ The recording lengths range from 195.624 to 244.296 seconds. The total duration 
 The steps below describe the conversion of the Dryad tables. This repository contains the converted files and their metadata. The conversion scripts are unavailable here.
 
 - Each headerless text table (time, then HbO and HbR for each channel) became one SNIRF 1.1 file. No signal was filtered, resampled, cropped or rescaled.
-- After conversion, every SNIRF file was read back and its samples, time vector and channel list matched the source table.
-- The source time column has 5 significant digits, so the time vector was rebuilt from its first value and first step. The original column is kept in the SNIRF auxiliary channel `source_time_col_s`.
+- Each run has one time value per sample. The SNIRF time vector uses a uniform step of 36 ms (104 runs) or 33 ms (40 runs).
+- The source time column has 5 significant digits, so the time vector was rebuilt from its first value and first step. The SNIRF auxiliary channel `source_time_col_s` preserves the original time column. Across all 144 runs, the largest absolute difference between that column and the uniform time vector is 5 ms.
 - The tables name no source-detector pairs. Source and detector numbers therefore repeat the channel number (`S1_D1`, `S2_D2`, ...) and do not identify physical optodes.
 
 ## Source files and omissions
 
 The Dryad archive contains 183 files. The conversion used all 144 recording tables (72 live and 72 video) and the block schedule in `onset.txt`. The original files remain on Dryad.
 
-- The 36 `*_xyz.txt` tables give channel coordinates in MNI space. They do not resolve the individual source and detector positions needed for the probe. Coordinates in `*_optodes.tsv` are `n/a` and SNIRF probe positions are NaN.
+- Dryad describes the 36 `*_xyz.txt` tables as MNI coordinates with one row per channel. They do not resolve the individual source and detector positions needed for the probe. Coordinates in `*_optodes.tsv` are `n/a` and SNIRF probe positions are NaN.
 - `ADOS4ASD.txt` contains individual clinical scores and is outside the scope of this recording conversion.
 - The archive’s `readme.txt` and the separate Dryad `README.md` document the file layout and protocol.
 

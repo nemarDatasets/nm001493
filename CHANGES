@@ -1,3 +1,7 @@
+1.0.9	2026-12-26
+  - Corrected the timing comparison in README.md and quantified the difference between the uniform SNIRF time vector and the original time column.
+  - Clarified the difference between channel coordinates and optode positions in README.md and the NIRS sidecars.
+
 1.0.8	2026-12-26
   - Documented the fixed SNIRF date and time, run lengths and channel counts by sampling rate in README.md.
   - Clarified which conversion materials are available.
