@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prediction of Individual Autism Diagnostic Observation Schedule (ADOS) scores based on neural responses during live eye-to-eye contact",
-  "description": "A derivative BIDS-NIRS dataset of functional near-infrared spectroscopy recordings from 36 adults (17 with autism spectrum disorder, 19 typically developed) during live eye-to-eye contact and prerecorded video gaze tasks. It provides oxygenated and deoxygenated haemoglobin concentration changes in SNIRF format for 144 runs, originally released to predict individual ADOS scores with support vector machines. Values are the depositor's released data, converted unchanged to BIDS.",
-  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system (780, 805 and 830 nm; 3 cm nominal source-detector distance). Each participant completed two runs of an EyeEye (live partner) task and two runs of an EyeVideo (prerecorded video) task, alternating gaze between the partner's eyes and an LED in blocks. HbO and HbR text tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "description": "A derivative BIDS-NIRS dataset of fNIRS recordings from 36 adults (17 with autism spectrum disorder, 19 typically developed) collected with a Shimadzu LABNIRS system. Participants completed two runs each of two tasks: live eye-to-eye contact (EyeEye) and eye contact with a prerecorded video partner (EyeVideo). Released oxygenated and deoxygenated haemoglobin concentration changes were converted unchanged to SNIRF. The data were used to predict individual ADOS scores from neural responses.",
+  "methods_description": "Functional near-infrared spectroscopy was recorded with a Shimadzu LABNIRS system at 780, 805 and 830 nm, with a nominal source-detector distance of 3 cm. Sampling rates were about 27.8 or 30.3 Hz. Each run alternated gaze between a partner's eyes and an LED in blocks. The released HbO/HbR text tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,18 +33,13 @@
       "term": "eye contact"
     },
     {
-      "term": "hyperscanning"
-    },
-    {
       "term": "ADOS"
     },
     {
       "term": "social neuroscience"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -96,5 +91,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0c96e5ae5f9d39143b60338a9e1cb55cc1e5535bd16b2e5777d892e027625b4c"
+  "source_hash": "540137dedec5c75885196c5bfb522265979fddb2239d4507e73e8c95c3230e6e"
 }
